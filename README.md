@@ -53,7 +53,7 @@ import HydrogenPayAstro from 'hydrogenpay-astro';
       amount={500}
       email="test@mail.com"
       customerName="John Doe"
-      apiKey="PK_TEST_XXXXXXXXXXXXXXX"
+      apiKey="PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
       description="Test description"
       currency="NGN"
       frequency={1}
